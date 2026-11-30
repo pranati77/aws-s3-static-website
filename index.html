@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Static Site — AWS S3 Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">S3 Static Host</div>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#checklist">Deploy Steps</a>
+      <a href="#interactive">Interactive Check</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="overview" class="card hero">
+      <h1>Static Website Hosted on Amazon S3</h1>
+      <p>
+        A lightweight static web page built with HTML, CSS, and JavaScript, version-controlled
+        with Git &amp; GitHub, and served directly from an Amazon S3 bucket.
+      </p>
+      <button id="themeBtn" type="button" class="btn">Toggle High-Contrast Card</button>
+    </section>
+
+    <section id="checklist" class="card">
+      <h2>Deployment Workflow</h2>
+      <ul class="steps-list">
+        <li><strong>1. Build &amp; Test Locally:</strong> Verify HTML, CSS, and JS in a browser.</li>
+        <li><strong>2. Push to GitHub:</strong> Track revisions in <code>aws-s3-static-website</code>.</li>
+        <li><strong>3. Configure S3 Bucket:</strong> Enable static website hosting and read policy.</li>
+        <li><strong>4. Upload &amp; Verify:</strong> Open the S3 website endpoint URL and test updates.</li>
+      </ul>
+    </section>
+
+    <section id="interactive" class="card">
+      <h2>Viva Readiness &amp; Deployment Logger</h2>
+      <p class="muted">Log a quick status note to verify client-side JavaScript state and DOM updates.</p>
+
+      <form id="noteForm" class="note-form">
+        <label for="stepInput">Verification Note</label>
+        <div class="input-row">
+          <input
+            id="stepInput"
+            type="text"
+            placeholder="e.g., Tested index.html on S3 static endpoint"
+            required
+          />
+          <button type="submit" class="btn">Add Log</button>
+        </div>
+        <p id="statusMsg" class="status-msg" aria-live="polite"></p>
+      </form>
+
+      <ul id="logList" class="log-list">
+        <li>Local browser check completed</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>B.Tech First-Year Cloud &amp; Web Design Project • Hosted on Amazon S3</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
